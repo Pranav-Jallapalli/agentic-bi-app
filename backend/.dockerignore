@@ -1,5 +1,13 @@
 node_modules
 npm-debug.log
 .env
+.env.*
 .git
 coverage
+test
+taskdef*.json
+data/documents.json
+data/saved-reports.json
+data/session-memory.json
+data/users.json
+data/workspaces.json
