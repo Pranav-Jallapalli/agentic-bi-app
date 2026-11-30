@@ -14,8 +14,13 @@ Agentic BI is a web application for asking business questions about retail sales
 
 ## Project structure
 
-- `frontend/` – React dashboard and user interface
-- `backend/` – Express API and orchestration layer
+- `frontend/` – React dashboard composition, feature components, state/API hooks, and presentation utilities
+- `backend/` – Express app composition and startup
+- `backend/src/controllers/` – HTTP request handlers grouped by feature
+- `backend/src/routes/` – Express route registration
+- `backend/src/middlewares/` – authentication and request middleware
+- `backend/src/models/` – JSON-backed persistence helpers
+- `backend/src/services/` – analytics, retrieval, and orchestration logic
 - `backend/src/mcp/` – MCP host plus SQL analytics and vector-search servers
 - `database/` – SQL seed scripts and dataset utilities
 - `docs/` – architecture notes and deployment documentation

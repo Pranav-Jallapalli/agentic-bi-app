@@ -8,6 +8,12 @@
 - LangChain.js splits attributed source documents, creates Gemini embeddings, retrieves similar chunks from pgvector, and supplies them as grounding context.
 - Python analytics remains a separate deterministic heuristic service; it is not a trained ML model and is independent of document retrieval.
 
+## Code organization
+
+- `backend/src/server.js` starts the HTTP listener and handles process shutdown; `app.js` composes Express middleware and feature routers.
+- Backend routes delegate HTTP handling to controllers. Controllers use the analytics/RAG services and JSON-backed repositories; MCP transport remains under `backend/src/mcp/`.
+- `frontend/src/App.jsx` composes the dashboard sections from `frontend/src/components/`. The `frontend/src/hooks/` hook owns dashboard state and API flows, with the API base URL in `frontend/src/services/` and presentation helpers in `frontend/src/utils/`.
+
 ## MCP Topology
 
 The backend MCP host starts two local child processes over stdio:
